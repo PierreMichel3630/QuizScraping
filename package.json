@@ -1,0 +1,29 @@
+{
+  "name": "quizscraping",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PierreMichel3630/QuizScraping.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/PierreMichel3630/QuizScraping/issues"
+  },
+  "homepage": "https://github.com/PierreMichel3630/QuizScraping#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.90.1",
+    "axios": "^1.13.2",
+    "axios-cookiejar-support": "^6.0.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "tough-cookie": "^6.0.0"
+  }
+}
